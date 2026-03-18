@@ -2,12 +2,42 @@
 <html lang="fr">
 <heal>
     <meta charset="uft-8">
-    <title>Mini LED</title>
+    <link rel="stylesheet" href="style.css">
+    <h1> Console DMX 5 Canaux </h1> 
 </heal>
 
+<nav>
+    <div class="div_nav">Accueil</div>
+    <div class="div_nav">Pilotage</div>
+    <div class="div_nav">Connexion</div>
+    <div class="div_nav">Inscription</div>
+</nav>
+
 <body>
-    <input type="text" id="edit" name="texte">
-    <button onclick="Ecrire()"></button>
+    <label for ="message-à-envoyer">Trame a envoyer :</label>
+    <input id="edit" oninput="TrameValide()" value = "0000000000">
+    <button onclick="Ecrire()">Envoyer</button>
+    <br>
+    <span id="longueur" class="vert">longueur</span>
+    
+    <span id="hexa" class="vert">hexa</span>
+    <br>
+    <label class="Canal" for="">Canal1</label>
+    <label class="Canal" for="">Canal2</label>
+    <label class="Canal" for="">Canal3</label>
+    <label class="Canal" for="">Canal4</label>
+    <label class="Canal" for="">Canal5</label>
+    <br>
+    <input type="range" class="scrollbar" id="canal1" min="0" max="255" value="0"/>
+    <input type="range" class="scrollbar" id="canal2" min="0" max="255" value="0"/>
+    <input type="range" class="scrollbar" id="canal3" min="0" max="255" value="0"/>
+    <input type="range" class="scrollbar" id="canal4" min="0" max="255" value="0"/>
+    <input type="range" class="scrollbar" id="canal5" min="0" max="255" value="0"/>
+    <br>
+    <button class="Full" onclick="FullOn()">FullOn</button>
+    <button class="Full" onclick="aleatoire()">Aleatoire</button>
+    <button class="Full" onclick="FullOff()">FullOff</button>
     <script type="text/javascript" src="main.js"></script>
+    <script type="text/javascript" src="test.js"></script>
 </body>
 </html>
